@@ -1,0 +1,6 @@
+streamlit>=1.2.0
+streamlit-aggrid>=1.2.1
+pandas>=1.4.0
+numpy>=1.26.0
+plotly>=5.0.0
+
